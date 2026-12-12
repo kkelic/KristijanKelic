@@ -14,22 +14,3 @@
 [![Codepen Badge](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/KristijanKelic/)
 
 <br/>
-
-**My GitHub Stats:**
-
-<div>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=KristijanKelic&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=dark" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KristijanKelic&show_icons=true&hide_border=true&layout=compact&theme=dark"/>
-</div>
-
-<br/>
-
-**This week stats:**
-
-<!--START_SECTION:waka-->
-
-```text
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
