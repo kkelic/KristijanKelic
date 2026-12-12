@@ -1,6 +1,4 @@
-# Hi there 👋
-
-## I'm <a href="https://kristijankelic.com" target="_blank">Kristijan Kelic</a>, Software Engineer from Croatia.
+## Hi there 👋, I'm <a href="https://kristijankelic.com" target="_blank">Kristijan Kelic</a>, Software Engineer from Croatia.
 
 <br/>
 
